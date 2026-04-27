@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Michela Giammona — Graphic Designer. Portfolio di progetti grafici e identità visiva.">
+  <title>Michela Giammona — Graphic Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Preload copertine per evitare caricamento ritardato -->
+  <link rel="preload" as="image" href="images/chi-sono/copertina.png">
+  <link rel="preload" as="image" href="images/mgm/copertina.png">
+  <link rel="preload" as="image" href="images/orat-orto/copertina.png">
+  <link rel="preload" as="image" href="images/brillantia/copertina.png">
+  <link rel="preload" as="image" href="images/wallpaper.png">
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Nav -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav-logo">MG</a>
+    <div class="nav-links">
+      <a href="chi-sono.html">Chi sono</a>
+      <a href="#lavori">Lavori</a>
+      <a href="#contatti">Contatti</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <a href="chi-sono.html" class="hero-content">
+      <p class="hero-label">Portfolio — Graphic Design</p>
+      <h1 class="hero-name">Michela<br>Giammona</h1>
+      <p class="hero-subtitle">Identità visiva &amp; comunicazione</p>
+      <span class="hero-cta">Chi sono ↗</span>
+    </a>
+    <div class="hero-scroll">
+      <span>Scorri</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects" id="lavori">
+    <div class="projects-header">
+      <p class="section-label">Lavori selezionati</p>
+    </div>
+
+    <div class="projects-list">
+
+      <a href="projects/mgm/index.html" class="project-card reveal">
+        <div class="project-image-wrap">
+          <div class="project-image" style="background-image: url('images/mgm/copertina.png')"></div>
+          <div class="project-overlay"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-number">01</span>
+            <span class="project-tag">Brand Identity</span>
+          </div>
+          <h2 class="project-title">MGM Commercial<br>Management and<br>Consultancy</h2>
+          <span class="project-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="projects/orat-orto/index.html" class="project-card project-card--reverse reveal">
+        <div class="project-image-wrap">
+          <div class="project-image" style="background-image: url('images/orat-orto/copertina.png')"></div>
+          <div class="project-overlay"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-number">02</span>
+            <span class="project-tag">Visual Design</span>
+          </div>
+          <h2 class="project-title">Orat-Orto</h2>
+          <span class="project-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="projects/brillantia/index.html" class="project-card reveal">
+        <div class="project-image-wrap">
+          <div class="project-image" style="background-image: url('images/brillantia/copertina.png')"></div>
+          <div class="project-overlay"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-number">03</span>
+            <span class="project-tag">Rebranding</span>
+          </div>
+          <h2 class="project-title">Brillantia<br>Rebranding</h2>
+          <span class="project-arrow">→</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contatti">
+    <div class="contact-inner">
+      <p class="section-label reveal">Contatti</p>
+      <h2 class="contact-heading reveal">Lavoriamo<br><em>insieme.</em></h2>
+      <div class="contact-links">
+        <a href="mailto:giammona.michela@libero.it" class="contact-link reveal">
+          <span>giammona.michela@libero.it</span>
+          <span class="contact-link-arrow">↗</span>
+        </a>
+<a href="https://www.linkedin.com/in/michela-giammona-56a6461b8" target="_blank" rel="noopener noreferrer" class="contact-link reveal">
+          <span>LinkedIn</span>
+          <span class="contact-link-arrow">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>© 2026 Michela Giammona</span>
+    <span>Graphic Designer</span>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

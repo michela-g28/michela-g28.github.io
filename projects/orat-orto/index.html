@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Orat-Orto — Visual Design by Michela Giammona.">
+  <title>Orat-Orto — Michela Giammona</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/project.css">
+  <link rel="preload" as="image" href="../../images/wallpaper.png">
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Nav -->
+  <nav class="nav" id="nav">
+    <a href="../../index.html" class="nav-logo">MG</a>
+    <div class="nav-links">
+      <a href="../../chi-sono.html">Chi sono</a>
+      <a href="../../index.html#lavori">Lavori</a>
+      <a href="../../index.html#contatti">Contatti</a>
+    </div>
+  </nav>
+
+  <!-- Project Hero -->
+  <section class="project-hero">
+    <div class="project-hero-top">
+      <a href="../../index.html" class="back-link">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="19 12 5 12"/><polyline points="12 5 5 12 12 19"/></svg>
+        Torna indietro
+      </a>
+      <span class="project-hero-number">02 / 03</span>
+    </div>
+
+    <h1 class="project-hero-title">Orat-Orto</h1>
+
+    <div class="project-hero-meta">
+      <div class="meta-item">
+        <span class="meta-label">Categoria</span>
+        <span class="meta-value">Visual Design</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Anno</span>
+        <span class="meta-value">2021</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Servizi</span>
+        <span class="meta-value">Identità visiva, Packaging</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery">
+    <div class="gallery-grid" id="galleryGrid">
+      <!-- Immagini generate da JS — vedi script in fondo -->
+    </div>
+  </section>
+
+  <!-- Project Nav -->
+  <div class="project-nav">
+    <a href="../mgm/index.html" class="project-nav-link">← Precedente</a>
+    <a href="../brillantia/index.html" class="project-nav-link">Prossimo progetto →</a>
+  </div>
+
+  <footer class="footer">
+    <span>© 2026 Michela Giammona</span>
+    <span>Graphic Designer</span>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizzatore immagini" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Chiudi">×</button>
+    <button class="lightbox-prev"  id="lightboxPrev"  aria-label="Immagine precedente">‹</button>
+    <button class="lightbox-next"  id="lightboxNext"  aria-label="Immagine successiva">›</button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImg">
+    </div>
+    <div class="lightbox-counter" id="lightboxCounter" aria-live="polite"></div>
+  </div>
+
+  <script src="../../js/main.js"></script>
+  <script src="../../js/project.js"></script>
+  <script>
+    /*
+     * Aggiungi qui le immagini del progetto Orat-Orto.
+     * Metti i file nella cartella: images/orat-orto/
+     *
+     * Esempio:
+     *   { src: '../../images/orat-orto/cover.jpg',   alt: 'Orat-Orto — Cover' },
+     *   { src: '../../images/orat-orto/etichetta.jpg', alt: 'Etichetta' },
+     */
+    const images = [
+      { src: '../../images/orat-orto/pag1.png', alt: 'Orat-Orto — 01' },
+      { src: '../../images/orat-orto/pag2.png', alt: 'Orat-Orto — 02' },
+      { src: '../../images/orat-orto/pag3.png', alt: 'Orat-Orto — 03' },
+      { src: '../../images/orat-orto/pag4.png', alt: 'Orat-Orto — 04' },
+    ];
+
+    initGallery(images);
+  </script>
+</body>
+</html>
